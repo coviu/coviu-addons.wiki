@@ -6,15 +6,24 @@
 
 ## Important Links 
 * [Coviu Addon Marketplace](https://coviu.com/addons) where existing Addons can be seen
+* Coviu Addon Developer Signup(Register for access to Developer Service Desk)
 * [Coviu Developer Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8) where you can reach us for support, bugs, feature requests and code submissions
 * [Sandbox registration](https://covi.io/checkout/register?next=%2Fcheckout%2Fallied-health%2Fclinic) where you can sign up for a Coviu account on our Staging environment, and test your Addon
 
-# Project Considerations
-## Pricing and Payment
-* Coviu charges practices (not patients) then remit fees to vendors each month
-* Practices are billed in their usual cycle
-* Addons are generally priced per month
+# Decide if an Addon is right for you
 
+1. Would you like your product and Coviu to work seamlessly in parallel?
+> Consider a [Link Integration](https://www.coviu.com/en-au/partner-with-coviu) instead of an Addon
+
+2. Would you like to embed Coviu in your product?
+> Consider our [Session API](https://www.coviu.com/en-au/partner-with-coviu) instead of an Addon
+
+3. Would you like to embed your product inside Coviu?
+> Would a screen share suffice? If so, Coviu can do that without modification. 
+
+> If a screenshare isn't sufficient, you should consider an Addon and continue below. Usually an Addon is most appropriate if input or rich interaction is required from the patient.
+
+# Project Considerations
 ## Typical Project 
 Timeline is typically 4-6 weeks from inception to public launch, with these steps:
 1. Partner: Reviews the Coviu user flow and decides on the most appropriate position for their Addon
@@ -22,6 +31,11 @@ Timeline is typically 4-6 weeks from inception to public launch, with these step
 3. Parter: Review sample code in this repo, and create a new Addon
 4. Coviu & Partner: Decide on timeline for shared marketing, PR and launch activities
 5. Partner: Submit Addon code at least 2 weeks before planned launch date
+
+## Pricing and Payment
+* Coviu charges practices (not patients) then remit fees to vendors each month
+* Practices are billed in their usual cycle
+* Addons are generally priced per month
 
 # Addon User Flow
 Addons can appear before entering a call (Pre call), activated during a call (On call), or displayed after a call (Post call).
