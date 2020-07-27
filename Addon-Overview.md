@@ -1,7 +1,7 @@
 # Overview
 
 * Addons are small applications that bring additional functionality to Coviu telehealth calls
-* Addons are installed from the [https://coviu.com/addons](Addon Marketplace), much like apps from the Apple Appstore
+* Addons are installed from the [Addon Marketplace](https://coviu.com/addons), much like apps from the Apple Appstore
 * Addons can be created by third parties to for deployment on Coviu, and in this wiki you'll find out how
 
 ## Important Links 
