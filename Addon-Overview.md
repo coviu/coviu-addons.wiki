@@ -21,7 +21,7 @@
 3. Would you like to embed your product inside Coviu?
 * Would a screen share suffice? If so, Coviu can do that without modification. 
 
-* If a screenshare isn't sufficient, you should consider an Addon and continue below. Usually an Addon is most appropriate if input or rich interaction is required from the patient.
+* If a screenshare is _not_ sufficient, then continue below because an Addon may be right for you. Usually an Addon is most appropriate if input or rich interaction is required from the patient.
 
 # Project Considerations
 ## Typical Project 
