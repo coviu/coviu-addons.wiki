@@ -4,9 +4,26 @@
 * Addons are installed from the [https://coviu.com/addons](Addon Marketplace), much like apps from the Apple Appstore
 * Addons can be created by third parties to for deployment on Coviu, and in this wiki you'll find out how
 
-
-Important Links
-* [Coviu Addon Marketplace](https://coviu.com/addons)
+## Important Links 
+* [Coviu Addon Marketplace](https://coviu.com/addons) where existing Addons can be seen
 * [Coviu Developer Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8) where you can reach us for support, bugs, feature requests and code submissions
 * [Sandbox registration](https://covi.io/checkout/register?next=%2Fcheckout%2Fallied-health%2Fclinic) where you can sign up for a Coviu account on our Staging environment, and test your Addon
+
+# Project Considerations
+## Pricing and Payment
+* Coviu charges practices (not patients) then remit fees to vendors each month
+* Practices are billed in their usual cycle
+* Addons are generally priced per month
+
+## Typical Project 
+Timeline is typically 4-6 weeks from inception to public launch, with these steps:
+1. Partner: Reviews the Coviu user flow and decides on the most appropriate position for their Addon
+2. Partner: Contact Coviu to request access to the Service Desk
+3. Parter: Review sample code in this repo, and create a new Addon
+4. Coviu & Partner: Decide on timeline for shared marketing, PR and launch activities
+5. Partner: Submit Addon code at least 2 weeks before planned launch date
+
+# Addon User Flow
+Addons can appear before entering a call (Pre call), activated during a call (On call), or displayed after a call (Post call).
+A complete user journey is shown below, with examples of each type of Addon
 
