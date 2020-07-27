@@ -13,15 +13,15 @@
 # Decide if an Addon is right for you
 
 1. Would you like your product and Coviu to work seamlessly in parallel?
-> Consider a [Link Integration](https://www.coviu.com/en-au/partner-with-coviu) instead of an Addon
+* Consider a [Link Integration](https://www.coviu.com/en-au/partner-with-coviu) instead of an Addon
 
 2. Would you like to embed Coviu in your product?
-> Consider our [Session API](https://www.coviu.com/en-au/partner-with-coviu) instead of an Addon
+* Consider our [Session API](https://www.coviu.com/en-au/partner-with-coviu) instead of an Addon
 
 3. Would you like to embed your product inside Coviu?
-> Would a screen share suffice? If so, Coviu can do that without modification. 
+* Would a screen share suffice? If so, Coviu can do that without modification. 
 
-> If a screenshare isn't sufficient, you should consider an Addon and continue below. Usually an Addon is most appropriate if input or rich interaction is required from the patient.
+* If a screenshare isn't sufficient, you should consider an Addon and continue below. Usually an Addon is most appropriate if input or rich interaction is required from the patient.
 
 # Project Considerations
 ## Typical Project 
