@@ -6,8 +6,7 @@
 
 ## Important Links 
 * [Coviu Addon Marketplace](https://coviu.com/addons) where existing Addons can be seen
-* Coviu Addon Developer Signup(Register for access to Developer Service Desk)
-* [Coviu Developer Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8) where you can reach us for support, bugs, feature requests and code submissions
+* [Coviu Developer Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8) where you can register for support, bugs, feature requests and code submissions
 * [Sandbox registration](https://covi.io/checkout/register?next=%2Fcheckout%2Fallied-health%2Fclinic) where you can sign up for a Coviu account on our Staging environment, and test your Addon
 
 # Decide if an Addon is right for you
