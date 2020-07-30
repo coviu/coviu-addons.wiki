@@ -39,6 +39,8 @@ Timeline is typically 4-6 weeks from inception to public launch, with these step
 Addons can appear before entering a call (Pre call), activated during a call (On call), or displayed after a call (Post call).
 A complete user journey is shown below, with examples of each type of Addon
 
+![](https://f.hubspotusercontent30.net/hubfs/4554639/Partnership%20Digital%20Assets/image-20200713-081746.png)
+
 # Next Steps
-* Visit[How to develop an Addon](https://github.com/coviu/coviu-addons/wiki/How-to-develop-an-Addon) with instructions for developers
+* Visit [How to develop an Addon](https://github.com/coviu/coviu-addons/wiki/How-to-develop-an-Addon) with instructions for developers
 
