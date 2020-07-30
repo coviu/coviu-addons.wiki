@@ -6,7 +6,8 @@
 
 ## Important Links 
 * [Coviu Developer Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8) - register for development access, support, bugs, feature requests and code submissions
-* [How to develop an Addon](https://github.com/coviu/coviu-addons/wiki/How-to-develop-an-Addon) - instructions for developers
+* [How to develop an Addon](https://github.com/coviu/coviu-addons/wiki) - this wiki which contains all documentation and sample code
+
 
 # Decide if an Addon is right for you
 
