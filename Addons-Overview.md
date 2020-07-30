@@ -7,6 +7,7 @@
 ## Important Links 
 * [Coviu Addon Marketplace](https://coviu.com/addons) where existing Addons can be seen
 * [Coviu Developer Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8) where you can register for development environment access support, bugs, feature requests and code submissions
+* [How to develop an Addon](https://github.com/coviu/coviu-addons/wiki/How-to-develop-an-Addon) with instructions for developers
 
 # Decide if an Addon is right for you
 
