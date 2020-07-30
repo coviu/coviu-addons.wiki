@@ -5,7 +5,6 @@
 * Addons can be created by third parties to for deployment on Coviu, and in this wiki you'll find out how
 
 ## Important Links 
-* [Coviu Addon Marketplace](https://coviu.com/addons) - existing Addons 
 * [Coviu Developer Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8) - register for development environment access, support, bugs, feature requests and code submissions
 * [How to develop an Addon](https://github.com/coviu/coviu-addons/wiki/How-to-develop-an-Addon) - instructions for developers
 
