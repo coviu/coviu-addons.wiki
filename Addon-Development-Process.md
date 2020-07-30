@@ -1,0 +1,1 @@
+![](https://f.hubspotusercontent30.net/hubfs/4554639/Partnership%20Digital%20Assets/download%20(1).png)
