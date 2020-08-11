@@ -1,6 +1,6 @@
-## Design (User experience)
+Design (User experience)
 * A mockup or wireframe of the proposed patient or practitioner journey 
-* The mockup validated by a prospective customer
+* Ideally the mockup is validated by a prospective customer
 
 ## Validation (QA) and Launch
 * A customer who has agreed to test the Addon in Staging
