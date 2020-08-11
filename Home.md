@@ -19,7 +19,7 @@
 
 * If a screenshare isn't sufficient, you should consider an Addon and continue below. Usually an Addon is most appropriate if input or rich interaction is required from the patient.
 
-# 2. Think about the entire project
+# 2. Consider the entire project
 ## Typical Project 
 Timeline is typically 4-6 weeks from inception to public launch, with these steps:
 1. Partner: Reviews the Coviu user flow and decides on the most appropriate position for their Addon
