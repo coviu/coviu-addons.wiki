@@ -8,9 +8,9 @@ Request access at the [Parter Service Desk](https://coviu.atlassian.net/serviced
 
 We will create your account in Coviu's development environment, and attach the plugin with URL you provided. In the development environment, you can easily set up a call and try out all related functions as you are an administrator in the team account by default. This registers you on our development environment, so please be aware it is subject to regular changes.
 
-In Settings --> Config --> Addons you will see plugin already installed in your account. When you launch a call window, you can easily load and activate your plugin in the drawer on the right-hand side. 
+In **Settings --> Config --> Addons** you will see plugin already installed in your account. When you launch a call window, you can easily load and activate your plugin in the drawer on the right-hand side. 
 
-In Settings --> Billing & Payment please add Stripe's test credentials into the payment section, to ensure that your development environment account does not expire: Visa: 4242 4242 4242 4242 and any combination of Expiry and CVC.
+In **Settings --> Billing & Payment** please add Stripe's test credentials into the payment section, to ensure that your development environment account does not expire: Visa: 4242 4242 4242 4242 and any combination of Expiry and CVC.
 
 # Step 3: Build your Addon based on sample code
 Check sample code in this repo for simple viewer plugins and other examples, which give you:
