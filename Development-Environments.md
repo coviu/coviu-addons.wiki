@@ -2,11 +2,11 @@ In Coviu, we can provide you with multiple environments for various development 
 
 # Introduction
 ## Local Sandbox - for your local-hosted addon (plugin)
-When you are developing your addon in your localhost, you can use local sandbox to point to your local-hosted addon. Say your local-hosted addon is at `http://localhost:9000/plugin.js`, your local sandbox's setting would be
+When you are developing your addon in your localhost, you can use local sandbox to point to your local-hosted addon. Say your local-hosted addon is at `http://localhost:9100/plugin.js`, your local sandbox's setting would be
 ```
 sandboxUrl: 'https://{local subdomain}.covi.io',
 pluginId: '{pluginId}',
-pluginUrl: 'http://localhost:9000/plugin.js',
+pluginUrl: 'http://localhost:9100/plugin.js',
 ```
 
 ## Staging Sandbox - for coviu-hosted addon (plugin)
@@ -24,7 +24,7 @@ Local Sandbox
 {
   sandboxUrl: 'https://applelocal.covi.io',
   pluginId: 'external-apple-local-plugin',
-  pluginUrl: 'http://localhost:9000/plugin.js'
+  pluginUrl: 'http://localhost:9100/plugin.js'
 }
 
 Staging Sandbox
