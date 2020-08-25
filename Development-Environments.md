@@ -18,7 +18,7 @@ pluginUrl: 'https://plugins.coviu.com/{pluginId}/build/{version}/plugin.js',
 ```
 
 # How To Register Sandboxes
-You can apply via tech support in service desk [link](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10094). In your first sandbox application, you will get two sandboxes - local and staging for your local development and UAT, respectively. For instance, a company `Apple` registers sandboxes then they will get sandbox setting like
+You can apply via tech support in service desk [link](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10094). In your first sandbox application, you will get **2** sandboxes - **local** and **staging** for your local development and UAT, respectively. For instance, a company `Apple` registers sandboxes then they will get sandbox setting like
 ```
 Local Sandbox
 {
