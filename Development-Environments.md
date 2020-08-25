@@ -4,17 +4,17 @@ In Coviu, we can provide you with multiple environments for various development 
 ## Local Sandbox - for your localhost addon
 If you launch your addon in your localhost, you can set up your local sandbox to point to your local addon (plugin). Say your local addon is hosted at `http://localhost:9000/plugin.js`, you can set up your local sandbox as below.
 ```
+sandboxUrl: 'https://{local subdomain}.covi.io',
 pluginId: '{pluginId}',
 pluginUrl: 'http://localhost:9000/plugin.js',
-linkedSubdomain: '{local subdomain}.covi.io'
 ```
 
 ## Staging Sandbox - for coviu-hosted addon
 When your addon code is ready to enter Coviu's software development lifecycle (SDLC), you can submit your addon source code via the [Source Code Submission at Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10098). Your addon source code will be reviewed and hosted on Coviu's domain as the following
 ```
+sandboxUrl: 'https://{staging subdomain}.covi.io',
 pluginId: '{pluginId}',
 pluginUrl: 'https://plugins.coviu.com/{pluginId}/build/{version}/plugin.js',
-linkedSubdomain: '{staging subdomain}.covi.io'
 ```
 
 ## How To Register Sandboxes
@@ -22,16 +22,16 @@ You can apply via tech support in service desk [link](https://coviu.atlassian.ne
 ```
 Local Sandbox
 {
+  sandboxUrl: 'https://applelocal.covi.io',
   pluginId: 'external-apple-local-plugin',
-  pluginUrl: 'http://localhost:9000/plugin.js',
-  linkedSubdomain: applelocal.covi.io
+  pluginUrl: 'http://localhost:9000/plugin.js'
 }
 
 Staging Sandbox
 {
+  sandboxUrl: 'https://apple.covi.io',
   pluginId: 'external-apple-plugin',
-  pluginUrl: 'https://plugins.coviu.com/external-apple-plugin/build/1.0.0/plugin.js',
-  linkedSubdomain: apple.covi.io
+  pluginUrl: 'https://plugins.coviu.com/external-apple-plugin/build/1.0.0/plugin.js'
 }
 ```
 
