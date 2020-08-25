@@ -1,4 +1,4 @@
-In Coviu, we can provide you with multiple environments for various development purposes.
+In Coviu, we can provide you with multiple environments for various development purpose.
 
 # Introduction
 ## Local Sandbox - for your local-hosted addon (plugin)
