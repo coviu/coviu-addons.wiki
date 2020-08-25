@@ -2,7 +2,7 @@ In Coviu, we can provide you with multiple environments for various development 
 
 # Introduction
 ## Local Sandbox - for your localhost addon (plugin)
-When you are developing your addon in your localhost, you can use local sandbox to point to your local-hosted addon. Say your local-hosted addon is at `http://localhost:9000/plugin.js`, your local sandbox's setting would be like
+When you are developing your addon in your localhost, you can use local sandbox to point to your local-hosted addon. Say your local-hosted addon is at `http://localhost:9000/plugin.js`, your local sandbox's setting would be
 ```
 sandboxUrl: 'https://{local subdomain}.covi.io',
 pluginId: '{pluginId}',
@@ -10,7 +10,7 @@ pluginUrl: 'http://localhost:9000/plugin.js',
 ```
 
 ## Staging Sandbox - for coviu-hosted addon (plugin)
-When your addon code is ready to enter Coviu's [software development lifecycle (SDLC)](https://github.com/coviu/coviu-addons/wiki/Addon-development-process), you can submit your addon source code via the [Source Code Submission at Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10098). Your addon source code will be reviewed, built and hosted on Coviu's domain (e.g. `https://plugins.coviu.com/{pluginId}/build/{version}/plugin.js`). Therefore your staging sandbox's setting would be like
+When your addon code is ready to enter Coviu's [software development lifecycle (SDLC)](https://github.com/coviu/coviu-addons/wiki/Addon-development-process), you can submit your addon source code via the [Source Code Submission at Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10098). Your addon source code will be reviewed, built and hosted on Coviu's domain (e.g. `https://plugins.coviu.com/{pluginId}/build/{version}/plugin.js`). Therefore your staging sandbox's setting would be 
 ```
 sandboxUrl: 'https://{staging subdomain}.covi.io',
 pluginId: '{pluginId}',
@@ -18,7 +18,7 @@ pluginUrl: 'https://plugins.coviu.com/{pluginId}/build/{version}/plugin.js',
 ```
 
 # How To Register Sandboxes
-You can apply via tech support in service desk [link](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10094). In your first sandbox application, you will get **2** sandboxes - **local** and **staging** for your local development and UAT, respectively. For instance, a company `Apple` registers sandboxes then they will get sandbox setting like
+You can apply via tech support in service desk [link](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10094). In your first sandbox application, you will get **2** sandboxes - **local** and **staging** for your local development and UAT, respectively. For instance, a company `Apple` registers sandboxes then they will get sandbox setting as
 ```
 Local Sandbox
 {
