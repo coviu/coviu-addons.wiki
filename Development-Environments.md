@@ -1,7 +1,6 @@
 In Coviu, we can provide you with multiple environments for various development purposes.
 
 # Introduction
-
 ## Local Sandbox - for your localhost addon
 If you launch your addon in your localhost, you can set up your local sandbox to point to your local addon (plugin). Say your local addon is hosted at `http://localhost:9000/plugin.js`, you can set up your local sandbox as below.
 ```
@@ -19,19 +18,21 @@ linkedSubdomain: '{staging subdomain}.covi.io'
 ```
 
 ## How To Register Sandboxes
-You can apply via tech support in service desk [link](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10094). In your first sandbox application, you will get two sandboxes - local and staging for your local development and UAT, respectively. For instance, a company `Apple` register sandboxes then they will get sandbox setting like
+You can apply via tech support in service desk [link](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10094). In your first sandbox application, you will get two sandboxes - local and staging for your local development and UAT, respectively. For instance, a company `Apple` registers sandboxes then they will get sandbox setting like
 ```
 Local Sandbox
 {
-pluginId: 'external-apple-local-plugin',
-pluginUrl: 'http://localhost:9000/plugin.js',
-linkedSubdomain: applelocal.covi.io
+  pluginId: 'external-apple-local-plugin',
+  pluginUrl: 'http://localhost:9000/plugin.js',
+  linkedSubdomain: applelocal.covi.io
 }
 
 Staging Sandbox
 {
-pluginId: 'external-apple-plugin',
-pluginUrl: 'https://plugins.coviu.com/external-apple-plugin/build/1.0.0/plugin.js',
-linkedSubdomain: apple.covi.io
+  pluginId: 'external-apple-plugin',
+  pluginUrl: 'https://plugins.coviu.com/external-apple-plugin/build/1.0.0/plugin.js',
+  linkedSubdomain: apple.covi.io
 }
 ```
+
+### If you need multiple local sandboxes for your team or company level development, you can also register via tech support in service desk [link](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10094)
