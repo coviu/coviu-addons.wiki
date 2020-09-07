@@ -43,7 +43,8 @@ Timeline is typically 4-6 weeks from inception to public launch, with these step
 # 4. Get in touch about the project
 1. Register your [development environments (sandbox)](https://github.com/coviu/coviu-addons/wiki/Development-Environments)
 2. Prepare the content and assets described in the [Addon project checklist](https://github.com/coviu/coviu-addons/wiki/Addon-project-checklist)
-3. Submit your questions or content at the[Partner Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8)
+3. Configure [webhooks](https://github.com/coviu/coviu-addons/wiki/How-to-use-webhook-to-interact-third-party-endpoints) to let your addon access your API endpoints
+4. Submit your questions or content at the[Partner Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8)
 
 # 5. Submit your code
 1. Submit your code at the [Partner Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8)
