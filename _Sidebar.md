@@ -1,1 +1,0 @@
-Coviu Add-on Marketplace https://coviu.com/addons
