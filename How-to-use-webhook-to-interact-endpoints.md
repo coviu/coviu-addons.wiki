@@ -11,17 +11,17 @@ The plugin webhook API is built on top of the internal webhook service. Each web
 Attempts to trigger a webhook with the id hookId, and passes the data provided.
 
 
-## This method will fail if:
-* There is no webhook registered with id `hookId`
+## This method will fail if
+* There is no webhook registered with `id`
 * The data provided in `data`, `headers`, or `queryParams` doesn’t adhere to the format described under the webhook registration
 * There is an unexpected internal service error
 
-## This method will succeed if:
+## This method will succeed if
 * The endpoint returns a success
 * The endpoint returns a failure
 * The endpoint cannot be contacted
 
-This method returns:
+This method returns
 ```
 {
   referenceId: <String>,
@@ -38,7 +38,7 @@ Webhook registration is available via service desk with the below [Service Desk]
 {
   id (required), 
   url (required),
-  method (required, e.g. GET, POST, DELETE, PUT)
+  method (required, e.g. "GET", "POST", "DELETE", "PUT")
   headers (required & pre-filled),
   queryParams: (optional),
   payloadType: `string` or `object` (ignore if payload not exist),
