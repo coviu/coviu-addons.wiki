@@ -21,7 +21,7 @@ Attempts to trigger a webhook with the id hookId, and passes the data provided.
 * The endpoint returns a failure
 * The endpoint cannot be contacted
 
-This method returns
+## This method returns
 ```
 {
   referenceId: <String>,
@@ -45,8 +45,7 @@ Webhook registration is available via service desk with the below [Service Desk]
   Content-Type: (optional),
 }
 ```
-Example:
-1. JSON response body
+## Example: JSON response body
 ```
 {
   id: ""
@@ -57,7 +56,7 @@ Example:
 },
 ```
 
-2. POST binary data
+## Example: POST binary data
 ```
 {
   id: "send-jpeg",
