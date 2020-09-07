@@ -12,6 +12,11 @@ The plugin webhook API is built on top of the internal webhook service. Each web
 `api.webhooks.trigger(webhookId <String>, data <String|Object>, headers <Object|{}>, queryParams <Object|null>) <Promise<Object>>`  
 Attempts to trigger a webhook with the id hookId, and passes the data provided.
 
+## Example
+```
+api.webhooks.trigger("webhookId", {key: value}, {header: headerValue}, null)
+```
+
 
 ## This method will fail if
 * There is no webhook registered with `webhookId`
