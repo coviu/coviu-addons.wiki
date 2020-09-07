@@ -1,8 +1,5 @@
 Version `1.0.0`
 
-
-![Diagram](file:///Users/jerry/Downloads/webhook.png)
-
 # Description
 A plugin interacts with external endpoints by registering as a webhook. A webhook is registered in a plugin config and must outline the format of the transmitted data. 
 
