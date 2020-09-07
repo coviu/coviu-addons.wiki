@@ -41,8 +41,8 @@ Webhook registration is available via service desk with the below [Service Desk]
   method (required, e.g. "GET", "POST", "DELETE", "PUT")
   headers (required & pre-filled),
   queryParams: (optional),
-  payloadType: `string` or `object` (ignore if payload not exist),
-  Content-Type: (optional),
+  payloadType: "string" or "object" (ignore if payload not exist),
+  "Content-Type": (optional),
 }
 ```
 ## Example: JSON response body
