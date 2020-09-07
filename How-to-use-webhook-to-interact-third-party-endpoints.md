@@ -9,12 +9,12 @@ The plugin webhook API is built on top of the internal webhook service. Each web
 
 
 # Usage
-`api.webhooks.trigger(hookId <String>, data <String|Object>, headers <Object|{}>, queryParams <Object|null>) <Promise<Object>>`  
+`api.webhooks.trigger(webhookId <String>, data <String|Object>, headers <Object|{}>, queryParams <Object|null>) <Promise<Object>>`  
 Attempts to trigger a webhook with the id hookId, and passes the data provided.
 
 
 ## This method will fail if
-* There is no webhook registered with `id`
+* There is no webhook registered with `webhookId`
 * The data provided in `data`, `headers`, or `queryParams` doesn’t adhere to the format described under the webhook registration
 * There is an unexpected internal service error
 
@@ -35,7 +35,7 @@ Attempts to trigger a webhook with the id hookId, and passes the data provided.
 
 
 # Webhook Registration
-Webhook registration is available via service desk with the below [Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10094) 
+Webhook registration is available via [Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10094) with below format
 ```
 {
   id (required), 
