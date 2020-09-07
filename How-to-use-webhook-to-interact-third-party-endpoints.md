@@ -1,6 +1,6 @@
-Version `1.0.0`
-
 ![webhook](https://github.com/coviu/coviu-addons/blob/master/docs/images/webhook.png?raw=true)
+
+Version `1.0.0`
 
 # Description
 A plugin interacts with external endpoints by registering as a webhook. A webhook is registered in a plugin config and must outline the format of the transmitted data. 
