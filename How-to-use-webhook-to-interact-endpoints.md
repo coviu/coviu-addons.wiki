@@ -7,7 +7,7 @@ The plugin webhook API is built on top of the internal webhook service. Each web
 
 
 # Usage
-`api.webhooks.trigger(hookId <String>, data <String|Object>, headers <Object|{}>, queryParams <Object|null>) <Promise<Object>>`
+`api.webhooks.trigger(hookId <String>, data <String|Object>, headers <Object|{}>, queryParams <Object|null>) <Promise<Object>>`  
 Attempts to trigger a webhook with the id hookId, and passes the data provided.
 
 
@@ -46,7 +46,7 @@ Webhook registration is available via service desk with the below [Service Desk]
 }
 ```
 Example:
-1. Json response body
+1. JSON response body
 ```
 {
   id: ""
