@@ -1,1 +1,1 @@
-![](https://f.hubspotusercontent30.net/hubfs/4554639/Partnership%20Digital%20Assets/download%20(1).png)
+![](https://github.com/coviu/coviu-addons/blob/master/docs/images/Addon%20Developer%20Framework%201.5.png)
