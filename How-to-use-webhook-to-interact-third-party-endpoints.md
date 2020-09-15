@@ -14,7 +14,7 @@ Attempts to trigger a webhook with the id hookId, and passes the data provided.
 
 ## Example
 ```
-api.webhooks.trigger("webhookId", {key: value}, {header: headerValue}, null)
+api.webhooks.trigger("webhookId", body: {key: value}, {header: headerValue}, null)
 ```
 
 
