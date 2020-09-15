@@ -42,14 +42,14 @@ api.webhooks.trigger("webhookId", {key: value}, {header: headerValue}, null)
 # Webhook Registration
 Webhook registration is available via [Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10094) with below format
 ## Webhook Format
-Js Object or Json
+Js Object or JSON
 ```
 {
   * id: {id}, 
   * url: {url},
   * method: {method}, // e.g. "GET", "POST", "DELETE", "PUT"
-  headers: {key: value}, // optional or pre-filled, Json format)
-  queryParams: {key: value}, // optional, Json format
+  headers: {key: value}, // optional or pre-filled, JSON format)
+  queryParams: [params], // optional, array of params
 }
 * means required
 ```
