@@ -56,7 +56,7 @@ Js Object or Json
 ## Example: JSON response body
 ```
 {
-  id: ""
+  id: "get-randomapi"
   url: "https://coviu.com/api/v1/randomApi",
   method: "GET",
   headers: {},
