@@ -47,7 +47,7 @@ Js Object or Json
 {
   * id: {id}, 
   * url: {url},
-  * method: {method}, // e.g. "GET", "POST", "DELETE", "PUT")
+  * method: {method}, // e.g. "GET", "POST", "DELETE", "PUT"
   headers: {key: value}, // optional or pre-filled, Json format)
   queryParams: {key: value}, // optional, Json format
 }
