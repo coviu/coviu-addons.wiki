@@ -47,9 +47,9 @@ Js Object or Json
 {
   * id: {id}, 
   * url: {url},
-  * method (e.g. "GET", "POST", "DELETE", "PUT"),
-  headers(optional or pre-filled, Json format): {key: value},
-  queryParams(optional, Json format): {key: value},
+  * method: {method}, // e.g. "GET", "POST", "DELETE", "PUT")
+  headers: {key: value}, // optional or pre-filled, Json format)
+  queryParams: {key: value}, // optional, Json format
 }
 * means required
 ```
