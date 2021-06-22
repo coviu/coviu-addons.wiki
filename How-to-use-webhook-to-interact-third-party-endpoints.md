@@ -1,4 +1,4 @@
-![webhook](https://github.com/coviu/coviu-addons/blob/master/docs/images/webhook.png?raw=true)
+![webhook](https://files.readme.io/c37bf36-webhook.png)
 
 Version `1.0.0`
 
