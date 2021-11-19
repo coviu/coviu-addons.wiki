@@ -10,7 +10,7 @@ pluginUrl: 'http://localhost:9100/plugin.js',
 ```
 
 ## Staging Sandbox - for coviu-hosted App
-When your App code is ready to enter Coviu's [software development lifecycle (SDLC)](https://github.com/coviu/coviu-addons/wiki/Addon-development-process), you can submit your App source code via the [Source Code Submission at Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10098). Your App source code will be reviewed, built and hosted on Coviu's domain (e.g. `https://plugins.coviu.com/{pluginId}/build/{version}/plugin.js`). Then you are able to trigger UAT process. Therefore your staging sandbox's setting would be 
+When your App code is ready to enter Coviu's [software development lifecycle (SDLC)](https://github.com/coviu/coviu-addons/wiki/App-development-process), you can submit your App source code via the [Source Code Submission at Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8/group/13/create/10098). Your App source code will be reviewed, built and hosted on Coviu's domain (e.g. `https://plugins.coviu.com/{pluginId}/build/{version}/plugin.js`). Then you are able to trigger UAT process. Therefore your staging sandbox's setting would be 
 ```
 sandboxUrl: 'https://{staging subdomain}.covi.io',
 pluginId: '{pluginId}',
