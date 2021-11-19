@@ -3,7 +3,7 @@
 Version `1.0.0`
 
 # Description
-A plugin interacts with external endpoints by registering as a webhook. A webhook is registered in a plugin config and must outline the format of the transmitted data. 
+An App interacts with external endpoints by registering as a webhook. A webhook is registered in a plugin config and must outline the format of the transmitted data. 
 
 The plugin webhook API is built on top of the internal webhook service. Each webhook request is performed via server-side communication. As such, every webhook invocation creates a metadata record and returns an invocation reference id.
 
