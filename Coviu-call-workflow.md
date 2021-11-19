@@ -1,5 +1,5 @@
-# Addon Locations 
-Addons can be shown or made available in three places throughout the call progress
+# App Locations 
+Apps can be shown or made available in three places throughout the call progress
 ![](https://f.hubspotusercontent30.net/hubfs/4554639/Partnership%20Digital%20Assets/Github%20Wiki/image-20200713-081746.png)
 
 # Call Workflow
@@ -11,7 +11,7 @@ Addons can be shown or made available in three places throughout the call progre
 ![](https://f.hubspotusercontent30.net/hubfs/4554639/Partnership%20Digital%20Assets/Github%20Wiki/d1LCBgomG1__iCchOieMBhuN9pNFNWC3iswpxr1RifpzElXaPahpQ-RtvpZsdg2aN1iY8x36p_-rnBIim87mRyA0y3ebHO1CPuH5-JScv62P_i6LbBOCARGVfZ8VPD8b19mwzRyZ.png)
 
 
-## 3. PRECALL / PRE WAITING AREA addon like ResApp is inserted here like below
+## 3. PRECALL / PRE WAITING AREA App like ResApp is inserted here like below
 ![](https://f.hubspotusercontent30.net/hubfs/4554639/Partnership%20Digital%20Assets/Github%20Wiki/image-20200713-051939.png)
 
 
@@ -23,11 +23,11 @@ Addons can be shown or made available in three places throughout the call progre
 ![](https://f.hubspotusercontent30.net/hubfs/4554639/Partnership%20Digital%20Assets/Github%20Wiki/-r3r-lHdodDra60kuMh96nZ7zVwPlln1uhaHkt49PT7LGfe5BJ3TX-wiQXGGwLyFiR4xbVpwpu21usH09ton9DDsQblay1ZlcTdydT4VXN2QYdgOBN3yyw8Ikl3ZKe3xNPbF9o8o.png)
 
 
-## 6. Once in the call, clicking Tools launches the list of INCALL addons
+## 6. Once in the call, clicking Tools launches the list of INCALL Apps
 ![](https://f.hubspotusercontent30.net/hubfs/4554639/Partnership%20Digital%20Assets/Github%20Wiki/image-20200615-071641.png)
 
 
-## 7. After a call is completed, a POST CALL addon can be shown
+## 7. After a call is completed, a POST CALL App can be shown
 ![](https://f.hubspotusercontent30.net/hubfs/4554639/Partnership%20Digital%20Assets/Github%20Wiki/image-20200713-051845.png)
 
 
