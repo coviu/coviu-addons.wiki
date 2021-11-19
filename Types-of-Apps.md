@@ -16,7 +16,7 @@ Con:
 ## IFrame App
 Apps can also be created be rendering an IFrame into the Addon window. This method can work well if you have an existing website which is suitable for rendering. Through the IFrame, its possible to show the host (usually clinician) and guest (usually client/patient) different views. It's also possible to allow both the guest and host to interact with an existing website.
 
-Example of IFrame Addon: [eLr for Coviu](https://coviu.com/addons/coviu-elr-resource-plugin)
+Example of IFrame App: [eLr for Coviu](https://coviu.com/addons/coviu-elr-resource-plugin)
 
 Pro: 
 * Use an existing website, or easily create a new one
