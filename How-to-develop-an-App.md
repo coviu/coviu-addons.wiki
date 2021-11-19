@@ -1,4 +1,4 @@
-# Step 1: Decide URL of your new Addon
+# Step 1: Decide URL of your new App
 The address of an App can be public or local. We suggest you assign a public URL to your App (e.g. https://{your domain}/app.js) so you can collaborate on development. With this, you can quickly develop and host App to adapt to business needs.
 
 If you don’t want a domain to host your App, you can choose a local url (e.g. http://localhost:3000/addon.js)
