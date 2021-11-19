@@ -34,15 +34,14 @@ Timeline is typically 4-6 weeks from inception to public launch, with these step
 * Apps are generally priced per month
 
 # 3. Dig into the technical documentation
-1. Consider [App project checklist](https://github.com/coviu/coviu-addons/wiki/Addon-project-checklist)
-2. Check out [App development process ](https://github.com/coviu/coviu-addons/wiki/Addon-development-process)
-3. Understand the user journey through [Coviu call workflow](https://github.com/coviu/coviu-addons/wiki/Coviu-call-workflow)
-4. See [Types of Apps](https://github.com/coviu/coviu-addons/wiki/Types-of-Addons) and decide which is right for you
-5. Visit [How to develop an App](https://github.com/coviu/coviu-addons/wiki/How-to-develop-an-Addon) with instructions for developers
+1. Consider [App project checklist](https://github.com/coviu/coviu-addons/wiki/App-project-checklist)
+2. Understand the user journey through [Coviu call workflow](https://github.com/coviu/coviu-addons/wiki/Coviu-call-workflow)
+3. See [Types of Apps](https://github.com/coviu/coviu-addons/wiki/Types-of-Apps) and decide which is right for you
+4. Visit [How to develop an App](https://github.com/coviu/coviu-addons/wiki/How-to-develop-an-App) with instructions for developers
 
 # 4. Get in touch about the project
 1. Register your [development environments (sandbox)](https://github.com/coviu/coviu-addons/wiki/Development-Environments)
-2. Prepare the content and assets described in the [App project checklist](https://github.com/coviu/coviu-addons/wiki/Addon-project-checklist)
+2. Prepare the content and assets described in the [App project checklist](https://github.com/coviu/coviu-addons/wiki/App-project-checklist)
 3. Configure [webhooks](https://github.com/coviu/coviu-addons/wiki/How-to-use-webhook-to-interact-third-party-endpoints) to let your App access your API endpoints
 4. Submit your questions or content at the [Partner Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8)
 
