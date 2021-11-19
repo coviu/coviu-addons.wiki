@@ -1,7 +1,7 @@
 # Step 1: Decide URL of your new App
 The address of an App can be public or local. We suggest you assign a public URL to your App (e.g. https://{your domain}/app.js) so you can collaborate on development. With this, you can quickly develop and host App to adapt to business needs.
 
-If you don’t want a domain to host your App, you can choose a local url (e.g. http://localhost:3000/addon.js)
+If you don’t want a domain to host your App, you can choose a local url (e.g. http://localhost:3000/app.js)
 
 # Step 2: Request development environment access and config
 Request access at the [Parter Service Desk](https://coviu.atlassian.net/servicedesk/customer/portal/8) and make sure to include your App URL from Step 1.
